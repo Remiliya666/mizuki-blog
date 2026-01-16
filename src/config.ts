@@ -52,7 +52,7 @@ export const siteConfig: SiteConfig = {
 		// 顶栏标题文本
 		text: "FLandre",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.png
-		icon: "D:/夸克下载/BHGIFCAJFCABC-vqCNOvQ869.png", // 请替换为你的图标路径
+		icon: "C:\\Users\\sunyongjie\\Desktop\\BHGIFCAJFCABC-vqCNOvQ869.png", // 请替换为你的图标路径
 	},
 
 	bangumi: {
