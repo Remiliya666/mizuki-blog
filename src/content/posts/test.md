@@ -3,7 +3,7 @@ title: My First Blog Post
 published: 2026-01-16
 description: This is the first post of my new Astro blog.
 tags: ["Test","Blog","Mizuki"]
-category: Front-end
+category: Test
 draft: false
 ---
 
