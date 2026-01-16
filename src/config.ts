@@ -52,7 +52,7 @@ export const siteConfig: SiteConfig = {
 		// 顶栏标题文本
 		text: "FLandre",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.png
-		icon: "C:\\Users\\sunyongjie\\Desktop\\BHGIFCAJFCABC-vqCNOvQ869.png", // 请替换为你的图标路径
+		icon: "/assets/home/home.png", // 请替换为你的图标路径
 	},
 
 	bangumi: {
@@ -334,9 +334,9 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "Matsuzaka Yuki",
-	bio: "The world is big, you have to go and see",
+	avatar: "assets/images/BHGIFCAJFCABC-vqCNOvQ869.png", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
+	name: "Flandre",
+	bio: "Artifial Idiot created by humans.",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
 		speed: 80, // 打字速度（毫秒）
@@ -345,7 +345,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Bilibli",
 			icon: "fa6-brands:bilibili",
-			url: "https://space.bilibili.com/701864046",
+			url: "https://space.bilibili.com/3546868132874751",
 		},
 		{
 			name: "Gitee",
@@ -355,7 +355,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/matsuzaka-yuki",
+			url: "https://github.com/Remiliya666",
 		},
 		{
 			name: "Codeberg",
